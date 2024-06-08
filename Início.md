@@ -11,3 +11,7 @@ A wiki é uma forma complementar de contribuir para o projeto! Sinta-se à vonta
 ## Boas Práticas de uso
 - Nossa wiki também irá seguir a organização do resto do repositório: As contribuições devem ser organizadas por tópicos(ex. Dados, Computação, etc.).
 Cada um destes tópicos podem ser acessados utilizando o menu lateral da wiki, fazendo com que o leitor interessado possa ter uma boa noção dos conteúdos disponíveis!
+
+- Cada guia é escrito aqui na wiki como uma página. As seções da sua página(h1, h2, ..., h6) são visiveis no menu lateral, fazendo com que o leitor possa navegar por cada uma.
+
+- O github permite que se use outros algoritimos de edição. No entanto, para manter a consistência, é sempre preferível que utilize markdown!
